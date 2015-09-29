@@ -16,6 +16,8 @@
     * sudo add-apt-repository ppa:numix/ppa
     * sudo apt-get update
     * sudo apt-get install numix-icon-theme-circle
+* Tweak Tool
+    * sudo apt-get install unity-tweak-tool
 
 ## Haskell
 * sudo apt-get install haskell-platform
