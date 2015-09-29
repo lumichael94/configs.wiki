@@ -11,6 +11,9 @@
 * sudo apt-get install tmux
 * sudo apt-get install vim
 
+## Essentials
+* sudo apt-get install git
+
 ## Appearance
 * Numix Theme and Circle Icons
     * sudo add-apt-repository ppa:numix/ppa
