@@ -13,6 +13,8 @@
 
 ## Essentials
 * sudo apt-get install git
+* Atom Editor
+    * https://atom.io/
 
 ## Appearance
 * Numix Theme and Circle Icons
