@@ -1,7 +1,24 @@
 ## Fresh install
 * sudo apt-get update
 * sudo apt-get upgrade
+
+
+## Gnome
+* sudo apt-get install gnome-shell
+
+## Terminal
+* sudo apt-get install zsh
+* sudo apt-get install tmux
 * sudo apt-get install vim
+
+## Appearance
+* Numix Circle
+** sudo add-apt-repository ppa:numix/ppa
+** sudo apt-get update
+** sudo apt-get install numix-icon-theme-circle
+
+## Haskell
+* sudo apt-get install haskell-platform
 
 ## Removing unused packages
 ### LibreOffice
