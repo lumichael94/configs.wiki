@@ -13,10 +13,9 @@
 
 ## Appearance
 * Numix Circle
-
-** sudo add-apt-repository ppa:numix/ppa
-** sudo apt-get update
-** sudo apt-get install numix-icon-theme-circle
+* * sudo add-apt-repository ppa:numix/ppa
+* * sudo apt-get update
+* * sudo apt-get install numix-icon-theme-circle
 
 ## Haskell
 * sudo apt-get install haskell-platform
