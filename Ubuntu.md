@@ -12,10 +12,10 @@
 * sudo apt-get install vim
 
 ## Appearance
-* Numix Circle
+* Numix Theme and Circle Icons
     * sudo add-apt-repository ppa:numix/ppa
     * sudo apt-get update
-    * sudo apt-get install numix-icon-theme-circle
+    * sudo apt-get install numix-gtk-theme numix-icon-theme-circle 
 * Tweak Tool
     * sudo apt-get install unity-tweak-tool
 
