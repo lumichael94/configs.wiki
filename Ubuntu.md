@@ -27,6 +27,7 @@
 ## Haskell
 * sudo apt-get install haskell-platform
 * For a more updated, cleaner installation, do not use this method.
+    * https://www.haskell.org/downloads/linux
 
 ## Java
 * java -version
