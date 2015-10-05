@@ -39,3 +39,8 @@
 * sudo apt-get remove --purge libreoffice*
 * sudo apt-get clean
 * sudo apt-get autoremove
+
+##For my Razer Blade 2013
+* https://insider.razerzone.com/index.php?threads/linux-on-a-new-blade.4115/
+    * After following the instructions, my left mouse click does not register.
+* https://wiki.archlinux.org/index.php/razer
