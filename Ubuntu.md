@@ -43,4 +43,5 @@
 ##For my Razer Blade 2013
 * https://insider.razerzone.com/index.php?threads/linux-on-a-new-blade.4115/
     * After following the instructions, my left mouse click does not register.
+    * synclient ClickPad=0 #This was 1 in "synclient -l". Turning it off fixed my problems.
 * https://wiki.archlinux.org/index.php/razer
