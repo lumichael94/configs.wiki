@@ -26,11 +26,13 @@
 
 ## Haskell
 * sudo apt-get install haskell-platform
+* For a more updated, cleaner installation, do not use this method.
 
 ## Java
 * java -version
 * sudo apt-get install default-jre
 * sudo apt-get install default-jdk
+
 
 ## Removing unused packages
 ### LibreOffice
