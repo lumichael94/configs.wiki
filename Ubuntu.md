@@ -24,11 +24,6 @@
 * Tweak Tool
     * sudo apt-get install unity-tweak-tool
 
-## Haskell
-* sudo apt-get install haskell-platform
-* For a more updated, cleaner installation, do not use this method.
-    * https://www.haskell.org/downloads/linux
-
 ## Java
 * java -version
 * sudo apt-get install default-jre
@@ -40,6 +35,9 @@
 * sudo apt-get remove --purge libreoffice*
 * sudo apt-get clean
 * sudo apt-get autoremove
+
+### Amazon
+* Remove using Ubuntu Software Center
 
 ##For my Razer Blade 2013
 * For more updated changes and to get my trackpad working, I opted to upgrade the linux kernel
